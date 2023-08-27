@@ -1,5 +1,5 @@
 import React from 'react';
-import { StyleSheet, TextInput, View } from 'react-native';
+import { Platform, StyleSheet, TextInput, View } from 'react-native';
 import Lottie from 'lottie-react-native';
 import { useKeyboardHandler } from 'react-native-keyboard-controller';
 import Reanimated, {
@@ -23,6 +23,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#5C5C5C',
   },
   lottie: {
+    width: '100%',
     height: 200,
   },
 });
@@ -59,6 +60,7 @@ function LottieAnimation() {
   return (
     <View style={styles.container}>
       <ReanimatedLottieView
+        renderMode={Platform.OS === 'ios' ? 'SOFTWARE' : 'AUTOMATIC'}
         style={styles.lottie}
         source={LockDebitCardMorph}
         animatedProps={animatedProps}
