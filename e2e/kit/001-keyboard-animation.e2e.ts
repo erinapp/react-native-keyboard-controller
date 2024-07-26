@@ -8,7 +8,7 @@ import {
   waitForExpect,
 } from "./helpers";
 
-describe("Example", () => {
+describe("Simple keyboard animation", () => {
   it("should navigate to `Animated transition` screen", async () => {
     await waitAndTap("animated_transition");
     await waitForElementById("keyboard_animation_text_input");
