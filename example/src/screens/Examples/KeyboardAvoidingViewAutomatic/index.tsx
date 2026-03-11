@@ -22,7 +22,6 @@ function KAVContent({
   automaticOffset: boolean;
 }) {
   return (
-    // @ts-expect-error discriminated union doesn't narrow with dynamic behavior
     <KeyboardAvoidingView
       automaticOffset={automaticOffset}
       behavior={behavior}
