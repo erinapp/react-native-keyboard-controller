@@ -25,9 +25,9 @@ type AnimatedScrollViewProps = React.ComponentProps<
   typeof Reanimated.ScrollView
 >;
 
-export type AnimatedScrollViewComponent = React.ForwardRefExoticComponent<
-  AnimatedScrollViewProps & React.RefAttributes<Reanimated.ScrollView>
->;
+/** ScrollView used with bottom padding; accepts Reanimated.ScrollView or a compatible wrapper. */
+export type AnimatedScrollViewComponent =
+  React.ComponentType<AnimatedScrollViewProps>;
 
 export type ScrollViewContentInsets = {
   top: number;
